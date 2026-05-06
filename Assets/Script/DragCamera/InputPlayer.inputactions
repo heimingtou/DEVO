@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "InputPlayer",
+    "maps": [
+        {
+            "name": "gamePlay",
+            "id": "fe43eb93-4419-43f3-889d-973509dc0966",
+            "actions": [
+                {
+                    "name": "drag",
+                    "type": "Button",
+                    "id": "35e4ca69-b7f9-48d8-93d5-0fabed422ce7",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "e158e9d9-db70-46fc-9f82-d2f268d29e30",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "drag",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

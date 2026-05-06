@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - enemy
+  - hero
+  - bullet
+  - warming
+  - Herocollider
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Hero
+  - Water
+  - UI
+  - Background
+  - Ontop
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: background
+    uniqueID: 422397703
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: hero
+    uniqueID: 207198953
+    locked: 0
+  - name: black_blood
+    uniqueID: 3985755547
+    locked: 0
+  - name: blood
+    uniqueID: 1719802845
+    locked: 0
+  - name: enemy_walk
+    uniqueID: 1812437081
+    locked: 0
+  - name: enemy_fly
+    uniqueID: 2906353625
+    locked: 0
+  - name: ontop
+    uniqueID: 3092753575
+    locked: 0

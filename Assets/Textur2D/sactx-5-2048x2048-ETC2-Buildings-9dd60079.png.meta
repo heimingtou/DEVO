@@ -1,0 +1,3876 @@
+fileFormatVersion: 2
+guid: 75e9d6bc7a3778947903fbde00cbeae3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1936
+        width: 307
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a5a1a3f22b1c404d8295700d28f2957
+      internalID: 1376463067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_1
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1985
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 523d84961d3a1554aa4a45405cd1aa04
+      internalID: 678989655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_2
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 1960
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b9a7e8293484b246a205b506062a249
+      internalID: 899790340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_3
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1960
+        width: 56
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001ea3d7207de4549921b0d24d2f1e5c
+      internalID: -1787759373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_4
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 1975
+        width: 67
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 283ba8181dd09c34dadf2f08c6d0a2ab
+      internalID: 1044501270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_5
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 1974
+        width: 65
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5890d47a6b6284b9c903056e03a186
+      internalID: 829613352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_6
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1956
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7e627d06fc73947aa3199864ac7ec5
+      internalID: 1807645870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_7
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1949
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7538f0942c32d754a8163e04e414f524
+      internalID: 602961245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_8
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1946
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91eede398c7c51746bc36c9be8acd052
+      internalID: -1613835491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_9
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 1932
+        width: 147
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4eebb527a44bd47b882a49293311be
+      internalID: -1138584220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_10
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1793
+        width: 206
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7725ee674ce7c894e8419f092ba954f7
+      internalID: -974961509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_11
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1870
+        width: 48
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb00415ec1b00ed46a1d4e0dcfd3b043
+      internalID: -94435710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_12
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1890
+        width: 56
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add4dd3c2379b8449ade507a4b578676
+      internalID: -533333951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_13
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 1890
+        width: 54
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a27f6b93596529449c45f1888f66195
+      internalID: 1601885707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_14
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1832
+        width: 201
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec35d3e7e761c0f4bab3026146b95cd0
+      internalID: -1404534269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_15
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 1858
+        width: 158
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df1ba9ce5ff51e548a642d4ad80e59fa
+      internalID: -1265184375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_16
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 1958
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a79122151707b745bf1805d98cb8f52
+      internalID: 346590525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_17
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1778
+        width: 197
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59a15246f2469ee48bd64a653813e9fa
+      internalID: 1837918341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_18
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1880
+        width: 104
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a22c568ea304c8747b0c1c46c93bce2f
+      internalID: 1565991519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_19
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1924
+        width: 52
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4add84b3a6df342a67944d170ab919
+      internalID: 1054107931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_20
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 1934
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988edc73fc9f5fb4a95ce5ff3add1b79
+      internalID: -1529133461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_21
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1898
+        width: 25
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09808a1ab339e8745aa3042b290f103a
+      internalID: 600365392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_22
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1902
+        width: 72
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3965e7581dc24747a8b54cc9a13f666
+      internalID: -71486655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_23
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1848
+        width: 140
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e85226f8c0c224da8e5f010b14cff5
+      internalID: 994028995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_24
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1763
+        width: 201
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2491555b1ec94643a06eb381dca77ea
+      internalID: -143400668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_25
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 1890
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f766114bdcfd01e4ca83c046a0d47557
+      internalID: 1113030152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_26
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 1890
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b209090143de08b4f8112c1120c841e5
+      internalID: 1817051282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_27
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1896
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35804e8d2ef8fb459fad427e1321e0d
+      internalID: 234448272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_28
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 1748
+        width: 204
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f27fd09ceca77a547a61469a2796f117
+      internalID: -839618588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_29
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1830
+        width: 135
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae137065f33e34e4797070f5f9a79518
+      internalID: 132057801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_30
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 1868
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f61076ef2c4f14948b3b7f8190946b70
+      internalID: 1409042648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_31
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1692
+        width: 209
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ea6283af115cd4285626e3ae72afba
+      internalID: -835978601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_32
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1782
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c50eba646da5449b6878ca6efca338
+      internalID: 314817225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_33
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1783
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be4f446b0cfde34e802d30388a9ec6c
+      internalID: 527792254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_34
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1437
+        width: 223
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 137742360edb81740b6b2056efe71cc5
+      internalID: 1121305803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_35
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 1685
+        width: 406
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4c0745c33facb43adde13176454ae1
+      internalID: 1486403277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_36
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1819
+        width: 50
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 493f9aa116537f0469cb7139460cbe70
+      internalID: -1806766161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_37
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 1819
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1e922945e78d445ad53beed13ef425
+      internalID: -37623031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_38
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1740
+        width: 34
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d09ec5dc5fb994d92b68278ebca1f6
+      internalID: -1349331864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_39
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1600
+        width: 209
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9922414802a5ca24a9dcf601da9da5ca
+      internalID: 1653598930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_40
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1600
+        width: 198
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6ee2c80ad54484ebd8d6091109a532
+      internalID: 781421922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_41
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1625
+        width: 189
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ce35aaa1c0a7574197fa8498bfba9c8
+      internalID: -891619311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_42
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1626
+        width: 197
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c458d49d5df784484af5112fbfd2cb
+      internalID: 1593031660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_43
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1592
+        width: 179
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0946a3ee8f30b542a2490f10971b5ff
+      internalID: 967895458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_44
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1737
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad74666a432fc834bb714f8630638272
+      internalID: -1520065582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1146
+        width: 506
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d22ee2329e82b4e860dd816df9afb4
+      internalID: 828380797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_46
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1531
+        width: 209
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb895e0147078d0438f5ca6b5f54eea9
+      internalID: -1566073523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_47
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 1678
+        width: 92
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c6ae2409ab9276469a5cb9bc4c7a5be
+      internalID: -1990004994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_48
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1450
+        width: 204
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b8c1ea5d5dc38741a39acdbc041d6e6
+      internalID: 497557183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_49
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 1540
+        width: 95
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f874cb1c351efa4c937406ef2b74270
+      internalID: 28410119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_50
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1607
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7bfd4020092c04183985f441078a0c
+      internalID: 814898821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_51
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 1459
+        width: 240
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b10318ecb2640064aa95cde6ca4b712c
+      internalID: -1494878246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_52
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1477
+        width: 93
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4da1ce2eb6fd64bbd4efa1a2fad135
+      internalID: -1457918310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_53
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1424
+        width: 209
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e340815763c37948be1181f0175d19a
+      internalID: 552655255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_54
+      rect:
+        serializedVersion: 2
+        x: 1781
+        y: 1541
+        width: 89
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae44ae74b0887074db89f3533c53a1a1
+      internalID: -714305781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_55
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 1528
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98915442f605289418e5fee84be35e42
+      internalID: 409948291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_56
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1478
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a84edcf9dfe1f4888542bae2705cca
+      internalID: -1503015339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_57
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 1386
+        width: 184
+        height: 146
+      alignment: 9
+      pivot: {x: 0.44614843, y: 0.34320152}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375d97d9e21d36843a876fde61f00dee
+      internalID: 522980696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_58
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 1451
+        width: 55
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd01a5aaba1fcd41b773aa9e0037c8a
+      internalID: -1009815764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_59
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 1449
+        width: 32
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81f363470822e54da0530efe13a1410
+      internalID: -285507041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_60
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 1308
+        width: 119
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ac111913536bab4db91943712148b50
+      internalID: -1368654358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_61
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1309
+        width: 209
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc57bb1eeb594424092b6e206dbd4db9
+      internalID: -1525998433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_62
+      rect:
+        serializedVersion: 2
+        x: 1895
+        y: 1449
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c2e700d19aed584eaa69df2e2a820a9
+      internalID: 1310320237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_63
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1314
+        width: 101
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cfa36715eeec947836db9172095686
+      internalID: 1254398554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_64
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1279
+        width: 204
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd6888ec85099fb4bbb27b44a8a70f36
+      internalID: 106745556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_65
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 1275
+        width: 195
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e741d4a0a4772f4eaa7675c08373540
+      internalID: 1080981038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_66
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 1388
+        width: 142
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 591dd011496bf8f4ead9ef314c713c48
+      internalID: -1692638105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_67
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 1386
+        width: 89
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7419438aa1c1d84d8844b9aa80e8e7c
+      internalID: 1181880038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_68
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1276
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ddf0ac498e7ea94982bd990ae334735
+      internalID: -2054811525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_69
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 1151
+        width: 198
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8623c186d7fb1408eef28d0719975f
+      internalID: -1314174244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_70
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1129
+        width: 204
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3510c018c1393894bac6a47230163b27
+      internalID: -825740617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_71
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 1235
+        width: 204
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e4aba4cc974dea4f9e67c1e9dc17bbf
+      internalID: -1301221562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_72
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 1228
+        width: 209
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cba24dfb1cf00f94da384e59580ad20a
+      internalID: 10420593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_73
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 976
+        width: 209
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd2874c6e19623c4ab18d0da28c7192a
+      internalID: 304810057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_74
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1093
+        width: 210
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6340c5b4b47d80d4796c50228a501d4b
+      internalID: 562758278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_75
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1116
+        width: 204
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cca0a291b315927458f6fc19b7af56eb
+      internalID: 1994052445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_76
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1088
+        width: 204
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ec43699f351a54585a7257240d94b3
+      internalID: 167392841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_77
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 1084
+        width: 204
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d924721e97ed5044ea9408d86db33dd1
+      internalID: 1392412672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_78
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1128
+        width: 90
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad578cd854dd1e946821011f0c035544
+      internalID: 1764499401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_79
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 1154
+        width: 45
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10374911f2a2fd241bee2e8fb892508a
+      internalID: 215133956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 996
+        width: 194
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2122d868b54f9a34c8bc3de684b328fc
+      internalID: 1791550197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_81
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 968
+        width: 413
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9584f2fe3ad9343a90be605544a52d
+      internalID: 1394094998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_82
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 1132
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0fccac4f9f29644c819521cf554931c
+      internalID: -14369746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_83
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 1098
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a59fd6586716c40a0a20ab34ddfbb5
+      internalID: 2136883407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_84
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 914
+        width: 209
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e4ed1a1814cba4b8d3e0350b2dd8be
+      internalID: -1517247168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_85
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 959
+        width: 204
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 484068ba974c66b4ea44c9ac3d8755ee
+      internalID: 1168943048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_86
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 941
+        width: 204
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c3b68c3b97314c489cde13f272ef91f
+      internalID: 206546729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_87
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 933
+        width: 204
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99190ff8f3b519b4bb47db39c49f84f0
+      internalID: -254471367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_88
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 1071
+        width: 123
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58dce7692c5ebb94a9d3114b32824702
+      internalID: -1691720390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_89
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 1036
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3596c645294b76c4cafb039a33b0876e
+      internalID: -745043494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_90
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1060
+        width: 15
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4973d6a43b8ce04490b3e9d499b5f57
+      internalID: -831698120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_91
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 916
+        width: 199
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e63a784040c7a41b9cf51edf9c0c9f
+      internalID: 1813120431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_92
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1046
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52ab30b08b75f1145b922f8dc26029a0
+      internalID: -594641572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_93
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 992
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44f8db25f785c094095881349418933d
+      internalID: 1755916250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_94
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 989
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357264b740ba8f54b9a9473a260e5c14
+      internalID: -1883593218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_95
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 980
+        width: 72
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f0090d0106c884b8c40214333b9ce6
+      internalID: -988623618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_96
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 981
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f46e091c663db034084f3d6dfb4f9640
+      internalID: -678386926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_97
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 883
+        width: 85
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00759658e78cc9540a1204d50fc72602
+      internalID: 1322229502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_98
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 824
+        width: 236
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0075b1f5cdc587469e6a44091281322
+      internalID: 167258350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_99
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 918
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03f68636f65572f47aab1cd3fb5b0169
+      internalID: -1199008613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_100
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 788
+        width: 204
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae254aef709c3454dabbc2e5a5e1020f
+      internalID: 1689078342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_101
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 815
+        width: 207
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419097984b3fba7459a1679463ee9b53
+      internalID: 879417239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_102
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 779
+        width: 408
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5dbadf0eda6c0642bab29881def7fa3
+      internalID: 1261609380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_103
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 773
+        width: 204
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527d25b6e21f86b429672320bb1ddaf2
+      internalID: 1636983526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_104
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 899
+        width: 59
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adea2b662e276b941b490f9dbca87965
+      internalID: -25904954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_105
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 883
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f9eff7b6ae141408dd3b7e5b9f7f1b
+      internalID: 2057600612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_106
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 886
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d68c4c153629645b455f3339f41ffb
+      internalID: -177742924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_107
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 892
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a7ae6f02779c9848b4d172c11aeb098
+      internalID: -327638018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_108
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 830
+        width: 112
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b841f5d351776794bb416758cae7a5f9
+      internalID: -1543096711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_109
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 825
+        width: 114
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a949f4211a90334e90a4822cca49384
+      internalID: -753994447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_110
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 874
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ea9539f009281488ebcb00061dab2b
+      internalID: 436276442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_111
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 879
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e26d455fbf258c429f8763dffabf80c
+      internalID: 575007034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_112
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 877
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02dc831226951184c9085df49415543f
+      internalID: 327430855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_113
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 876
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a5bfca543fbc1a4ba11b236159cead5
+      internalID: -1531205159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_114
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 696
+        width: 190
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd24648f8f34a84f8a9dc867ff846a7
+      internalID: -615527544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_115
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 788
+        width: 304
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bcc2933e7f804a4fb4a311042872400
+      internalID: -1443061306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_116
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 866
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd43e085accf4448bc48b36f5b516fe
+      internalID: 1875098408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_117
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 664
+        width: 236
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3c4f666ef19f8b41a3b3c15b8ae3948
+      internalID: 2089698578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_118
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 636
+        width: 236
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a144786962b0f64abf26039c3e10e1d
+      internalID: -127454186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_119
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 636
+        width: 232
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5e3184d294e954a85d766e37c7e1d7
+      internalID: 1740832349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_120
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 653
+        width: 209
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74895a613a28bd74088a4a9fcc44e5b0
+      internalID: 912824116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_121
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 644
+        width: 210
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb03bfb38c8b06d4fbb0ea1f75ca5d0e
+      internalID: 1603449047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_122
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 615
+        width: 204
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1496abd0012c96e418547c0adae1e9c9
+      internalID: 1850603637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_123
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 616
+        width: 178
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2233e7e29449d4fa7c1f387e46e6da
+      internalID: -65706781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_124
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 757
+        width: 97
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3620a286fee3ad41bfcd7cdc6b8122b
+      internalID: -24206184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_125
+      rect:
+        serializedVersion: 2
+        x: 1881
+        y: 752
+        width: 109
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c77a989426b49643abe3d2432f2348f
+      internalID: 2118839074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 506
+        width: 440
+        height: 184
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8389a0d0f8947ad449378c6a22ab58ae
+      internalID: 892392657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_127
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 678
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 205289d2fe955d548be975004b95b086
+      internalID: -480892287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_128
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 606
+        width: 209
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f592edab7bd8c4e8040e466c7175db
+      internalID: 1534319614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_129
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 238
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc4c3f7d468dd3c428617bd75106e13d
+      internalID: 109758394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_130
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 476
+        width: 236
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65ef473219a1bbb45be5152631d7c419
+      internalID: -250689747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_131
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 476
+        width: 236
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da265578131b705479fc679902def0b9
+      internalID: 958755555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_132
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 494
+        width: 204
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac5d24b6a463e5c4dacd420ceacf9ccb
+      internalID: 405887279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_133
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 492
+        width: 189
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd230b8f4aafdb3409079e8d218c7667
+      internalID: 842492170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_134
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 460
+        width: 205
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd530b4ea3d58e64687fab536a968724
+      internalID: 1767161886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_135
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 459
+        width: 413
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb5646447f064441bfd151258b84ba8
+      internalID: -875445552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_136
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 367
+        width: 93
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 100707ca728fc6c4cbee0ed994b2be08
+      internalID: 1524888527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_137
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 372
+        width: 55
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82dfd1f5a2dfb764080cd42ec74ffb82
+      internalID: -1411693682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_138
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 320
+        width: 236
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 905aaff68d4875a44af8962301b6c611
+      internalID: -1764632039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_139
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 396
+        width: 67
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b6d5438ba4491c4b8635746bcd70acf
+      internalID: 1258125604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_140
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 334
+        width: 209
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f46e689c375234eb33e61084d7c65a
+      internalID: 768490690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_141
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 333
+        width: 205
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b605490bde3db694daa0dbda18f1bda2
+      internalID: -468220598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_142
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 304
+        width: 209
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ffe485e9644eca40b68c3c09badb2d6
+      internalID: -1543480580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_143
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 312
+        width: 206
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 055d74f23edfba04dba891bcccd2874f
+      internalID: 1038660526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_144
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 304
+        width: 180
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9723c40fc196b4186da3d0cad5f90d
+      internalID: 1784146992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_145
+      rect:
+        serializedVersion: 2
+        x: 1996
+        y: 420
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4af8d26b036993b439315381821c0f44
+      internalID: 986653555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_146
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 327
+        width: 127
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80601ba8e4be3384ab97fc54dddde12c
+      internalID: 1371874713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_147
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 386
+        width: 58
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f02b23595235aed4596b42d7ca7d03ed
+      internalID: -991514541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_148
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 193
+        width: 250
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c79ee7dda9fe6b4fb18d6c1609b99db
+      internalID: -576782050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_149
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 185
+        width: 198
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2449fa6e4eb3d43bef2665d2c5950b
+      internalID: 1385036836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_150
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 160
+        width: 236
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362690d1671379e49add3f88168d9558
+      internalID: -2037370523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_151
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 160
+        width: 198
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5678942, y: 0.3211497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a35ffe6fd940d4985fcf448c4395e8
+      internalID: 1353047765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_152
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 174
+        width: 204
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 195aa8c72ace5ed4fa9b016d6d10775d
+      internalID: -698797190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_153
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 165
+        width: 180
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c29839c036bd274a837f56b2af1a066
+      internalID: -2050285547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_154
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 151
+        width: 418
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f832d9d96edd000468ad8db5405df1cc
+      internalID: 1433390911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_155
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 303
+        width: 53
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b21865942528f394981cbf561575e3fb
+      internalID: -2000984639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_156
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 204
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f9bb23d24b36744a9873234f210e38e
+      internalID: 1023691522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_157
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 4
+        width: 204
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b8608a6136b26443baae89b4ba8910e
+      internalID: 657035171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_158
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 2
+        width: 178
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33fd8c04e21fdd248bc9d63f6ea1509e
+      internalID: -735258785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_159
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 2
+        width: 204
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85698c9ad4ab5fc4595d8bcb3fbe5429
+      internalID: 903251623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_160
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 152
+        width: 209
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e6c192ee80d28e49b90c33bc2fe34bf
+      internalID: 2049866864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_161
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 4
+        width: 236
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4c9ec573165b0b48bee4ad8fbbd34b6
+      internalID: 865370718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_162
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0458dd793715b7e4aa8e287f4eb13b33
+      internalID: -2097891587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_163
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 4
+        width: 232
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b04cd580fdac8f4a8a6af59977b829e
+      internalID: 426022498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_164
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 2
+        width: 200
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a257067233d5cea4f9406385052b37bc
+      internalID: 339649418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_165
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 4
+        width: 200
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8869837840fc4348a1cbab63aead0e3
+      internalID: 1991679327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_166
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2
+        width: 191
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f868eb2435791e94f9bdcb76934357c9
+      internalID: 1570407738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_167
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 52
+        width: 46
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5898dd1009c4984d87f7f3c358c2bf2
+      internalID: -938206821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_168
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 52
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c06f20d0add30b4c86e0a53b15c131f
+      internalID: -1124628377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_169
+      rect:
+        serializedVersion: 2
+        x: 1927
+        y: 2
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9acf6019a532aef448fa84dbf9529267
+      internalID: -2089687228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-5-2048x2048-ETC2-Buildings-9dd60079_170
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 26
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 009b829d4fe9b694fa83818561f9d57d
+      internalID: 664951001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_0: 1376463067
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_1: 678989655
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_10: -974961509
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_100: 1689078342
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_101: 879417239
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_102: 1261609380
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_103: 1636983526
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_104: -25904954
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_105: 2057600612
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_106: -177742924
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_107: -327638018
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_108: -1543096711
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_109: -753994447
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_11: -94435710
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_110: 436276442
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_111: 575007034
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_112: 327430855
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_113: -1531205159
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_114: -615527544
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_115: -1443061306
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_116: 1875098408
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_117: 2089698578
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_118: -127454186
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_119: 1740832349
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_12: -533333951
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_120: 912824116
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_121: 1603449047
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_122: 1850603637
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_123: -65706781
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_124: -24206184
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_125: 2118839074
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_126: 892392657
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_127: -480892287
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_128: 1534319614
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_129: 109758394
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_13: 1601885707
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_130: -250689747
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_131: 958755555
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_132: 405887279
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_133: 842492170
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_134: 1767161886
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_135: -875445552
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_136: 1524888527
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_137: -1411693682
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_138: -1764632039
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_139: 1258125604
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_14: -1404534269
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_140: 768490690
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_141: -468220598
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_142: -1543480580
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_143: 1038660526
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_144: 1784146992
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_145: 986653555
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_146: 1371874713
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_147: -991514541
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_148: -576782050
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_149: 1385036836
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_15: -1265184375
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_150: -2037370523
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_151: 1353047765
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_152: -698797190
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_153: -2050285547
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_154: 1433390911
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_155: -2000984639
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_156: 1023691522
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_157: 657035171
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_158: -735258785
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_159: 903251623
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_16: 346590525
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_160: 2049866864
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_161: 865370718
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_162: -2097891587
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_163: 426022498
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_164: 339649418
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_165: 1991679327
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_166: 1570407738
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_167: -938206821
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_168: -1124628377
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_169: -2089687228
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_17: 1837918341
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_170: 664951001
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_18: 1565991519
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_19: 1054107931
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_2: 899790340
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_20: -1529133461
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_21: 600365392
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_22: -71486655
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_23: 994028995
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_24: -143400668
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_25: 1113030152
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_26: 1817051282
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_27: 234448272
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_28: -839618588
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_29: 132057801
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_3: -1787759373
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_30: 1409042648
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_31: -835978601
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_32: 314817225
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_33: 527792254
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_34: 1121305803
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_35: 1486403277
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_36: -1806766161
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_37: -37623031
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_38: -1349331864
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_39: 1653598930
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_4: 1044501270
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_40: 781421922
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_41: -891619311
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_42: 1593031660
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_43: 967895458
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_44: -1520065582
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_45: 828380797
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_46: -1566073523
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_47: -1990004994
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_48: 497557183
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_49: 28410119
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_5: 829613352
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_50: 814898821
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_51: -1494878246
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_52: -1457918310
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_53: 552655255
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_54: -714305781
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_55: 409948291
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_56: -1503015339
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_57: 522980696
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_58: -1009815764
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_59: -285507041
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_6: 1807645870
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_60: -1368654358
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_61: -1525998433
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_62: 1310320237
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_63: 1254398554
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_64: 106745556
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_65: 1080981038
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_66: -1692638105
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_67: 1181880038
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_68: -2054811525
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_69: -1314174244
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_7: 602961245
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_70: -825740617
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_71: -1301221562
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_72: 10420593
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_73: 304810057
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_74: 562758278
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_75: 1994052445
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_76: 167392841
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_77: 1392412672
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_78: 1764499401
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_79: 215133956
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_8: -1613835491
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_80: 1791550197
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_81: 1394094998
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_82: -14369746
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_83: 2136883407
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_84: -1517247168
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_85: 1168943048
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_86: 206546729
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_87: -254471367
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_88: -1691720390
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_89: -745043494
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_9: -1138584220
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_90: -831698120
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_91: 1813120431
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_92: -594641572
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_93: 1755916250
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_94: -1883593218
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_95: -988623618
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_96: -678386926
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_97: 1322229502
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_98: 167258350
+      sactx-5-2048x2048-ETC2-Buildings-9dd60079_99: -1199008613
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
