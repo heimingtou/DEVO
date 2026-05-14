@@ -5,10 +5,6 @@ using UnityEngine;
 public class PoolingBulletManager : MonoBehaviour
 {
     // Start is called before the first frame update
-
-
-    
-    
     public List<bullet> pooledObject;
     public Dictionary<int, Stack<bullet>> PoolObjectDict;
     public static PoolingBulletManager instance;
@@ -26,10 +22,11 @@ public class PoolingBulletManager : MonoBehaviour
         {
 
             Stack<bullet> list = new Stack<bullet>();
-            for (int i = 0; i < 10; i++)
+            for (int i = 0; i < 15; i++)
             {
                 bullet obj = Instantiate(item);
                 obj.id = id;
+                obj.transform.SetParent(this.transform);
                 obj.gameObject.SetActive(false);
                 list.Push(obj);
             }
@@ -42,6 +39,7 @@ public class PoolingBulletManager : MonoBehaviour
     {
         Stack<bullet> addPool = PoolObjectDict[id];
         bullet obj = Instantiate(pooledObject[id]);
+        obj.transform.SetParent(this.transform);
         obj.gameObject.SetActive(false);
         obj.id = id;
         // GameObject obj = Instantiate(prefabPoolObject[name]);

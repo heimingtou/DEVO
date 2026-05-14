@@ -342,13 +342,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 120
-  maxhp: 1800
+  maxhp: 4200
   damage: 2
   cost: 15
   element: 4
   blood: {fileID: 8231094605329780811}
-  explore: {fileID: 5774825345857168559, guid: d7524059204935c4a9339c1b74574b16, type: 3}
-  id: 0
+  idexplore: 1
+  levelEnemy: 1
 --- !u!95 &5000973477616374702
 Animator:
   serializedVersion: 5
@@ -549,7 +549,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: 0
   type: 0
-  speed: 0.5
+  speed: 0.8
+  levelOf: 1
 --- !u!95 &7295349860875639641
 Animator:
   serializedVersion: 5
@@ -611,7 +612,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_Sprite: {fileID: 1306656203, guid: 16dc6eb21e54ea5419ba0c9ac3bd1a22, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

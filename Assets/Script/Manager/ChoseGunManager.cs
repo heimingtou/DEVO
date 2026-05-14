@@ -5,6 +5,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using UnityEngine.UIElements;
 
 public class ChoseGunManager : MonoBehaviour
 {
@@ -18,24 +19,39 @@ public class ChoseGunManager : MonoBehaviour
     public TMP_Text type;
     public TMP_Text pinkGem;
     public TMP_Text totalPin;
+    public UnityEngine.Sprite background5;
+    public UnityEngine.Sprite background0;
+    public UnityEngine.UI.Image background;
+
     int count = 0;
     public List<RawImage> ListLockImg;
     // Start is called before the first frame update
     void Start()
     {
-        //PlayerPrefs.SetInt(keyForData.level_key, 5);
+        PlayerPrefs.SetInt(keyForData.level_key, 8);
+        
         SpawnGunShop();
         TextCount();
         //PlayerPrefs.SetInt(keyForData.gem_key, 9000);
         pinkGem.text = PlayerPrefs.GetInt(keyForData.gem_key).ToString();
         totalPin.text=PlayerPrefs.GetInt(keyForData.pin_key).ToString();
         int i = PlayerPrefs.GetInt(keyForData.level_key);
+        if (i > 5)
+        {
+            background.sprite = background5;
+            return;
+        }
+        else
+        {
+            background.sprite = background0;
+        }
         Debug.Log(i);
         for (int j=0; j<ListLockImg.Count;j++)
         {
             ListLockImg[j].gameObject.SetActive(true);
         }
         ListLockImg[i-1].gameObject.SetActive(false);
+        
     }
 
     // Update is called once per frame
@@ -47,6 +63,10 @@ public class ChoseGunManager : MonoBehaviour
     {
         int i = 0;
         int level= PlayerPrefs.GetInt(keyForData.level_key);
+        if (level > 5)
+        {
+            level = 5;
+        }
         foreach (GameObject tower in GunUseManager.instance.listGunUse)
         {
             GameObject shop = Instantiate(buttonPrefab, shopContent);

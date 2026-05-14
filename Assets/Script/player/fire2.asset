@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: fire2
   m_EditorClassIdentifier: 
   MaxHp: 225
-  Damage: 330
+  Damage: 400
   Range: 2
   Level: 0
   cost: 100
-  countDown: 0.7
+  countDown: 0.6
   element: 2
   cointUpdate: 850

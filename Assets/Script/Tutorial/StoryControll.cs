@@ -42,19 +42,31 @@ public class StoryControll : MonoBehaviour
     {
             if (Input.GetKeyDown(KeyCode.Space))
             {
-                if (!isVideoFinished)
-                {
-                    SwitchToDialogue();
-                }
-                else if (isTyping)
-                {
-                    FinishLineImmediately();
-                }
-                else
-                {
-                    ShowNextLine();
-                }
+            handleChange();
             }
+        if (Input.touchCount > 0)
+        {
+            Touch touch = Input.GetTouch(0);
+            if (touch.phase == TouchPhase.Began)
+            {
+                handleChange();
+            }
+        }
+    }
+    void handleChange()
+    {
+        if (!isVideoFinished)
+        {
+            SwitchToDialogue();
+        }
+        else if (isTyping)
+        {
+            FinishLineImmediately();
+        }
+        else
+        {
+            ShowNextLine();
+        }
     }
     void SwitchToDialogue()
         {

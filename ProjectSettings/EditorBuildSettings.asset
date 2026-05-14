@@ -15,6 +15,9 @@ EditorBuildSettings:
     path: Assets/Scenes/ChoseGun.unity
     guid: 83c38b02be1a5f74e90bd81094d4fd28
   - enabled: 1
+    path: Assets/Scenes/SendMail.unity
+    guid: d7d0a1319a86ee749a907cd3408674de
+  - enabled: 1
     path: Assets/Scenes/story.unity
     guid: dcfc0c5c507f6224094f90b0d41db94b
   - enabled: 1

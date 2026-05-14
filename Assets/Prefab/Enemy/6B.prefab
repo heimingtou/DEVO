@@ -244,7 +244,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 1812437081
   m_SortingLayer: 4
-  m_SortingOrder: 0
+  m_SortingOrder: 7
   m_Sprite: {fileID: 21300000, guid: 90ee7787efd3885428d5ad13ba6512db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -341,13 +341,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 800
-  maxhp: 30000
+  maxhp: 55000
   damage: 2
   cost: 30
   element: 4
   blood: {fileID: 5957693581970915148}
-  explore: {fileID: 1857460510383690280, guid: 33c673c6cee69d54e931c01aa8f5606b, type: 3}
-  id: 0
+  idexplore: 1
+  levelEnemy: 3
 --- !u!1 &9203711698430035309
 GameObject:
   m_ObjectHideFlags: 0
@@ -525,4 +525,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: 0
   type: 1
-  speed: 0.2
+  speed: 0.3
+  levelOf: 2

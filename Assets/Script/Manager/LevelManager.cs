@@ -46,7 +46,7 @@ public class LevelManager : MonoBehaviour
             {
                 squad = 2; 
             }
-            else if(count>10)
+            else if(count>30)
             {
                 squad = 3;
             }

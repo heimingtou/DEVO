@@ -74,6 +74,7 @@ public class gameManager : MonoBehaviour
     }
     void Start ()
     {
+       
         Debug.Log("bat dau");
         showWave();
         popupWin.transform.localScale = Vector3.zero;

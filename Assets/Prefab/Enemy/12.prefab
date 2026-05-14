@@ -346,8 +346,8 @@ MonoBehaviour:
   cost: 13
   element: 2
   blood: {fileID: 2321786599886854171}
-  explore: {fileID: 1857460510383690280, guid: 33c673c6cee69d54e931c01aa8f5606b, type: 3}
-  id: 0
+  idexplore: 2
+  levelEnemy: 0
 --- !u!1 &9203711698430035309
 GameObject:
   m_ObjectHideFlags: 0
@@ -526,3 +526,4 @@ MonoBehaviour:
   id: 0
   type: 2
   speed: 0.5
+  levelOf: 1

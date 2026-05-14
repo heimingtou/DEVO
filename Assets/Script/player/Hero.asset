@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: Hero
   m_EditorClassIdentifier: 
   MaxHp: 150
-  Damage: 60
+  Damage: 50
   Range: 4.5
   Level: 0
   cost: 0
   countDown: 0.1
   element: 0
+  cointUpdate: 0

@@ -342,13 +342,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 120
-  maxhp: 150
+  maxhp: 120
   damage: 2
   cost: 2
   element: 4
   blood: {fileID: 8231094605329780811}
-  explore: {fileID: 5774825345857168559, guid: d7524059204935c4a9339c1b74574b16, type: 3}
-  id: 0
+  idexplore: 0
+  levelEnemy: 0
 --- !u!95 &5000973477616374702
 Animator:
   serializedVersion: 5
@@ -550,6 +550,7 @@ MonoBehaviour:
   id: 0
   type: 1
   speed: 2
+  levelOf: 0
 --- !u!95 &7295349860875639641
 Animator:
   serializedVersion: 5

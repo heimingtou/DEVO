@@ -45,34 +45,52 @@ public class desigStory : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Space))
         {
-            if (isTyping)
+            handleInputAction();   
+        }
+        if (Input.touchCount > 0)
+        {
+            Touch touch = Input.GetTouch(0);
+            if (touch.phase == TouchPhase.Began)
             {
-                // Nếu đang gõ mà bấm Space thì hiện hết chữ luôn cho nhanh
-                FinishLineImmediately();
-            }
-            else if (!isAfterBattle)
-            {
-                // Sau khi xem Hint xong, bấm Space lần nữa để đi đánh nhau
-                Debug.Log("Chuyển sang cảnh chọn súng/chiến đấu...");
-                PlayerPrefs.SetInt("IsAfterBattle", 1); // Đánh dấu để khi quay lại sẽ hiện Result
-                string map = PlayerPrefs.GetString(keyForData.map_key);
-                SceneManager.LoadScene(map);
-            }
-            else
-            {
-                // Sau khi xem Result xong, bấm Space để chuyển sang Level tiếp theo
-                Debug.Log("Tiếp tục hành trình khám phá...");
-                PlayerPrefs.SetInt("IsAfterBattle", 0); // Reset trạng thái
-                                                        // Lưu ý: Việc tăng Level nên thực hiện ở đây hoặc sau khi hiện Result
-                                                        // SceneManager.LoadScene("MainMap"); 
-                int level = PlayerPrefs.GetInt(keyForData.level_key);
-                level++;
-                PlayerPrefs.SetInt(keyForData.level_key, level);
-                SceneManager.LoadScene("ChoseGun");
+                handleInputAction();
             }
         }
     }
-
+    void handleInputAction()
+    {
+        if (isTyping)
+        {
+            // Nếu đang gõ mà bấm Space thì hiện hết chữ luôn cho nhanh
+            FinishLineImmediately();
+        }
+        else if (!isAfterBattle)
+        {
+            // Sau khi xem Hint xong, bấm Space lần nữa để đi đánh nhau
+            Debug.Log("Chuyển sang cảnh chọn súng/chiến đấu...");
+            PlayerPrefs.SetInt("IsAfterBattle", 1); // Đánh dấu để khi quay lại sẽ hiện Result
+            string map = PlayerPrefs.GetString(keyForData.map_key);
+            SceneManager.LoadScene(map);
+        }
+        else
+        {
+            int level = PlayerPrefs.GetInt(keyForData.level_key);
+            // Sau khi xem Result xong, bấm Space để chuyển sang Level tiếp theo
+            Debug.Log("Tiếp tục hành trình khám phá...");
+            PlayerPrefs.SetInt("IsAfterBattle", 0); // Reset trạng thái
+                                                    // Lưu ý: Việc tăng Level nên thực hiện ở đây hoặc sau khi hiện Result
+                                                    // SceneManager.LoadScene("MainMap");
+                                                    // 
+            if (level == 5)
+            {
+                SceneManager.LoadScene("SendMail");
+            }
+            
+                level++;
+                PlayerPrefs.SetInt(keyForData.level_key, level);
+            
+            SceneManager.LoadScene("ChoseGun");
+        }
+    }
     void ShowNextLine()
     {
         Debug.Log(currentLevelIndex);

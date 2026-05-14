@@ -10,9 +10,9 @@ GameObject:
   m_Component:
   - component: {fileID: 8433872402256858508}
   - component: {fileID: 2577615745384090397}
-  - component: {fileID: 8939515096170567001}
   - component: {fileID: 6666015839066038962}
   - component: {fileID: 4548588651227360526}
+  - component: {fileID: 6183399174494188091}
   m_Layer: 0
   m_Name: New Prefab 9
   m_TagString: Untagged
@@ -28,13 +28,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2212529674388444060}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.665745, w: 0.7461794}
+  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
   m_LocalPosition: {x: -0.4865, y: -0.1573, z: 0}
   m_LocalScale: {x: 0.2398, y: 0.2627, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 83.479}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
 --- !u!212 &2577615745384090397
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -87,24 +87,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &8939515096170567001
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2212529674388444060}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d61a749c143679546aa76adc94a401f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  target: {fileID: 0}
-  id: 5
-  speed: 5
-  damage: 0
-  element: 0
-  isActive: 0
 --- !u!61 &6666015839066038962
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -177,3 +159,21 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &6183399174494188091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2212529674388444060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1423c82c1783d0458f0f9f5fe68e69f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  target: {fileID: 0}
+  id: 5
+  speed: 15
+  damage: 0
+  element: 0
+  isActive: 0

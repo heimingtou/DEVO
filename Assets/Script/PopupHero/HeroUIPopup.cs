@@ -43,7 +43,7 @@ public class HeroUIPopup : MonoBehaviour
         Icon.sprite=sr.sprite;
         IconElement.sprite=element;
         damage.text = targetSprite.currentDamage.ToString();
-        range.text = (targetSprite.currentRange*target.transform.localScale.x).ToString();
+        range.text = (Mathf.Round(targetSprite.currentRange*target.transform.localScale.x*100)/100).ToString();
         level.text = (targetSprite.currentLevel+1).ToString();
         if(targetSprite.currentLevel==targetSprite.updateRange.Count-1)
         {
@@ -55,7 +55,7 @@ public class HeroUIPopup : MonoBehaviour
         }
         else
        { Ldamage.text = targetSprite.Ndamge.ToString();
-        Lrange.text = ((targetSprite.Nrange)* target.transform.localScale.x).ToString();
+        Lrange.text = (Mathf.Round((targetSprite.Nrange)* target.transform.localScale.x*100)/100).ToString();
         Llevel.text = (targetSprite.currentLevel + 2f).ToString();
         price.text = targetSprite.currentCost.ToString();
            

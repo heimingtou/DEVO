@@ -1,10 +1,13 @@
 ﻿using FluffyUnderware.Curvy.Controllers;
 using System.Collections;
 using System.Collections.Generic;
+using System.Data.SqlTypes;
 using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
+    // Tạo một sự kiện khi chết
+    public System.Action<Transform> OnEnemyDie;
     // Start is called before the first frame update
     public float hp;
     public float maxhp;
@@ -15,8 +18,9 @@ public class Enemy : MonoBehaviour
     //public float speed;
     public GameObject blood;
     float x;
-    public GameObject explore;
-    public int id;// id trong pooling
+    public int idexplore;
+    public int levelEnemy;
+    //public int id;// id trong pooling
     void Start()
     {
         hp = maxhp;
@@ -74,8 +78,9 @@ public class Enemy : MonoBehaviour
     }
     public void die()
     {
-        
-        Instantiate(explore,transform.position,Quaternion.identity);
+
+        //Instantiate(explore,transform.position,Quaternion.identity);
+        PoolingVFX.instance.getVfx(idexplore,transform.position);
         SplineController controller = GetComponentInParent<SplineController>();
         if (controller != null)
         {
@@ -85,9 +90,9 @@ public class Enemy : MonoBehaviour
         blood.transform.localScale = new Vector3(x, blood.transform.localScale.y, blood.transform.localScale.z);
 
         EnemyContaint parent = transform.parent.GetComponent<EnemyContaint>();
-   
+        OnEnemyDie?.Invoke(this.transform);
         poolManager.instance.ReturnEnemy(parent);
-        spawnEnemyManager.instance.countEnemyLive--;
+        spawnEnemyManager.instance.RemoveEnemy();
        
     }
 }

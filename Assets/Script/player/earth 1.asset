@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: earth 1
   m_EditorClassIdentifier: 
   MaxHp: 100
-  Damage: 300
-  Range: 3.5
+  Damage: 400
+  Range: 3
   Level: 0
   cost: 100
-  countDown: 0.8
+  countDown: 0.6
   element: 5
   cointUpdate: 800

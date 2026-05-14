@@ -20,6 +20,7 @@ public class spawnEnemyManager : MonoBehaviour
     //public GameObject PositionSpawn;
     public bool isSpawn;
     float timer = 0;
+    float timeSpaw=0.3f;
     public static spawnEnemyManager instance;
     public int countEnemy;
     public int count;
@@ -55,25 +56,17 @@ public class spawnEnemyManager : MonoBehaviour
             if(LevelManager.instance.countWave == LevelManager.instance.waveForLevel)
             {
                 NextWave.instance.ChangeWave("End Wave");
-                if (countEnemyLive <= 0)
-                {
-
-                    gameManager.instance.win();
-                    Debug.Log(countEnemyLive);
-                    endGame = true;
-
-                }
             }
         }
         if (!isSpawn)
             return;
         
         timer += Time.deltaTime;
-        if(timer>0.3)
+        if(timer>timeSpaw)
         {
             timer = 0;
             spawn();
-            
+            Debug.Log(timeSpaw);
             //count++;
         }
 
@@ -177,36 +170,21 @@ public class spawnEnemyManager : MonoBehaviour
     }
     void spawn()
     {
-        /*Sinh enemy*/
-        //int select = UnityEngine.Random.Range(0, LevelManager.instance.EnemyForWave[LevelManager.instance.countWave-1].idEnemy.Count);
-        
-        //int index = LevelManager.instance.EnemyForWave[LevelManager.instance.countWave-1].idEnemy[select].id;
-        //EnemyContaint enemy=poolManager.instance.GetEnemy(index);
-        //countEnemyLive++;
-        ///*Chon Path*/
-        //if (enemy == null)
-        //{
-        //    //Debug.Log("khong tao duoc enemy");
-        //}
-        //else
-        //{
-        //    count++;
-        //}
-        //if (CurvySplineManager.instance.allSplines[enemy.type] == null)
-        //{
-         
-        //}
-        //else
-        //{
-           
-        //}
         EnemyContaint enemy=poolManager.instance.GetEnemy(temp.id);
-        countEnemyLive++;
+        if (enemy.levelOf == 0)
+        {
+            timeSpaw = 0.1f;
+        }
+        else if (enemy.levelOf == 1 ){
+            timeSpaw = 0.4f;
+        }
+        else
+        {
+            timeSpaw = 0.5f;
+        }
+            countEnemyLive++;
         temp.percent--;
         count++;
-
-
-
         int select = LevelManager.instance.EnemyForWave[LevelManager.instance.countWave - 1].countPath;
         if (select > (CurvySplineManager.instance.allSplines[enemy.type].Count/3f))
         {
@@ -249,5 +227,16 @@ public class spawnEnemyManager : MonoBehaviour
             NextWave.instance.ChangeWave($"Wave {LevelManager.instance.countWave}/{LevelManager.instance.waveForLevel}");
         }
         OffWarming();
+    }
+    public void RemoveEnemy()
+    {
+        //countEnemyLive--;
+        Enemy[] activeEnemies = GameObject.FindObjectsOfType<Enemy>();
+        if (count==countEnemy&& LevelManager.instance.countWave == LevelManager.instance.waveForLevel && activeEnemies.Length <= 0)
+        {
+            gameManager.instance.win();
+            Debug.Log(countEnemyLive);
+            endGame = true;
+        }
     }
 }

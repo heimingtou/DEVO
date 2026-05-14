@@ -20,8 +20,9 @@ public class TowerInfPopup : MonoBehaviour
     // Start is called before the first frame update
    public void SetPopup(towerGun tower)
     {
+        
         damage.text =   tower.data.Damage.ToString();
-        range.text  =   (tower.data.Range* tower.transform.localScale.x).ToString();
+        range.text = Mathf.RoundToInt(tower.data.Range * tower.transform.localScale.x).ToString();
         hp.text     =   tower.data.MaxHp.ToString();
         speed.text  =   tower.data.countDown.ToString();
         if(tower.isUnclock)

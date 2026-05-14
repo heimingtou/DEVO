@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: water1
   m_EditorClassIdentifier: 
   MaxHp: 30
-  Damage: 300
-  Range: 2.5
+  Damage: 400
+  Range: 2.3
   Level: 0
   cost: 100
-  countDown: 0.8
+  countDown: 0.7
   element: 4
   cointUpdate: 850

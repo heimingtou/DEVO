@@ -10,6 +10,11 @@ public class Change : MonoBehaviour
     public GameObject Guid;
 
     public GameObject tutorialPopup;
+    int level;
+    public void Start()
+    {
+        level = PlayerPrefs.GetInt(keyForData.level_key);
+    }
     public void OpenTutorial()
     {
 
@@ -26,47 +31,80 @@ public class Change : MonoBehaviour
     public void GoFire()
     {
         PlayerPrefs.SetInt("IsAfterBattle", 0);
-        if (PlayerPrefs.GetInt(keyForData.level_key) != 3)
+        if (level == 3)
+        {
+            PlayerPrefs.SetString(keyForData.map_key, "fire");
+            Time.timeScale = 1;
+            SceneManager.LoadScene("story");
+        }
+        else if (level > 5)
+            SceneManager.LoadScene("fire");
+        else
             return;
-        SceneManager.LoadScene("story");
-        PlayerPrefs.SetString(keyForData.map_key, "fire");
-        Time.timeScale = 1;
+       
     }
     public void GoWood()
     {
         PlayerPrefs.SetInt("IsAfterBattle", 0);
-        if (PlayerPrefs.GetInt(keyForData.level_key) != 1)
+        if (level == 1)
+         { SceneManager.LoadScene("story");
+            PlayerPrefs.SetString(keyForData.map_key, "Wood");
+            Time.timeScale = 1;
+        }
+        else if (level > 5)
+            SceneManager.LoadScene("Wood");
+        else
             return;
-        SceneManager.LoadScene("story");
-        PlayerPrefs.SetString(keyForData.map_key, "Wood");
-        Time.timeScale = 1;
+           
     }
     public void GoMetal()
     {
         PlayerPrefs.SetInt("IsAfterBattle", 0);
-        if (PlayerPrefs.GetInt(keyForData.level_key) != 2)
+        if (level== 2)
+            {
+            PlayerPrefs.SetString(keyForData.map_key, "Metal");
+            Time.timeScale = 1;
+
+            SceneManager.LoadScene("story"); }
+        else if (level > 5)
+            SceneManager.LoadScene("Metal");
+        else
             return;
-        SceneManager.LoadScene("story");
-        PlayerPrefs.SetString(keyForData.map_key, "Metal");
-        Time.timeScale = 1;
+      
     }
     public void GoWater()
     {
         PlayerPrefs.SetInt("IsAfterBattle", 0);
-        if (PlayerPrefs.GetInt(keyForData.level_key) != 4)
-            return;
+        if (level == 4)
+        {
             SceneManager.LoadScene("story");
-        PlayerPrefs.SetString(keyForData.map_key, "water");
-        Time.timeScale = 1;
+            PlayerPrefs.SetString(keyForData.map_key, "water");
+            Time.timeScale = 1;
+        }
+        else if (level > 5)
+        {
+            SceneManager.LoadScene("water");
+        }
+        else
+            return;
+            
     }
     public void GoEarth()
     {
-        PlayerPrefs.SetInt("IsAfterBattle", 0);
-        if (PlayerPrefs.GetInt(keyForData.level_key) != 5)
-            return;
-        SceneManager.LoadScene("story");
-        PlayerPrefs.SetString(keyForData.map_key, "Earth");
         Time.timeScale = 1;
+        PlayerPrefs.SetInt("IsAfterBattle", 0);
+        if (level == 5)
+        {
+            SceneManager.LoadScene("story");
+            PlayerPrefs.SetString(keyForData.map_key, "Earth");
+
+        }
+        else if (level > 5)
+        {
+            SceneManager.LoadScene("Earth");
+        }
+        else
+            return;
     }
     public void GoMenu()
     {

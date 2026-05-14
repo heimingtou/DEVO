@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: water3
   m_EditorClassIdentifier: 
   MaxHp: 30
-  Damage: 45
+  Damage: 50
   Range: 2
   Level: 0
   cost: 80

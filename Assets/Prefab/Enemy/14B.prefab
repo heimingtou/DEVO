@@ -340,14 +340,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08643079d5229834c9b89162422e05db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  hp: 300
-  maxhp: 16000
+  hp: 3500
+  maxhp: 150
   damage: 2
   cost: 20
   element: 2
   blood: {fileID: 2321786599886854171}
-  explore: {fileID: 1857460510383690280, guid: 33c673c6cee69d54e931c01aa8f5606b, type: 3}
-  id: 0
+  idexplore: 2
+  levelEnemy: 3
 --- !u!1 &9203711698430035309
 GameObject:
   m_ObjectHideFlags: 0
@@ -526,3 +526,4 @@ MonoBehaviour:
   id: 0
   type: 2
   speed: 0.3
+  levelOf: 2

@@ -8,4 +8,5 @@ public class EnemyContaint : MonoBehaviour
     public int id;
     public enemyType type;
     public float speed;
+    public int levelOf;
 }

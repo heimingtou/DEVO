@@ -33,10 +33,11 @@ public class poolManager : MonoBehaviour
         {
 
             Stack<EnemyContaint> list = new Stack<EnemyContaint>();
-            for (int i = 0; i < 60; i++)
+            for (int i = 0; i < 15; i++)
             {
                 EnemyContaint obj = Instantiate(item,poolParent);
                 obj.id = id;
+                obj.transform.SetParent(this.transform);
                 obj.gameObject.SetActive(false);
                 list.Push(obj);
             }
@@ -49,6 +50,7 @@ public class poolManager : MonoBehaviour
     {
         Stack<EnemyContaint> addPool = PoolObjectDict[id];
         EnemyContaint obj = Instantiate(pooledObject[id],poolParent.position,Quaternion.identity);
+        obj.transform.SetParent(this.transform);
         obj.gameObject.SetActive(false);
         obj.id = id;
        // GameObject obj = Instantiate(prefabPoolObject[name]);

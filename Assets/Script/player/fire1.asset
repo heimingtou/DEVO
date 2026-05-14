@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: fire1
   m_EditorClassIdentifier: 
   MaxHp: 50
-  Damage: 150
-  Range: 3
+  Damage: 70
+  Range: 2.8
   Level: 0
   cost: 75
-  countDown: 0.4
+  countDown: 0.1
   element: 2
   cointUpdate: 950

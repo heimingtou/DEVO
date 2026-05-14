@@ -31,6 +31,7 @@ public class tower : MonoBehaviour
        Enemy enemy= other.GetComponent<Enemy>();
         if (enemy != null)
         {
+            enemy.OnEnemyDie += RemoveEnemy;
            enemiesInRange.Add(other.transform);
             //Debug.Log("da vao");
         }
@@ -42,7 +43,12 @@ public class tower : MonoBehaviour
         {
             enemiesInRange.Remove(other.transform);
             //Debug.Log("da ra");
+            enemy.OnEnemyDie -= RemoveEnemy;
         }
+    }
+    public void RemoveEnemy(Transform other)
+    {
+        enemiesInRange.Remove(other);
     }
     public  virtual void Awake()
     { 

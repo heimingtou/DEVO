@@ -16,16 +16,21 @@ public class UIPopupManager : MonoBehaviour
     public Sprite[] ListGif;
     public Image gif1;
     public Image gif2;
+    int level;
     public void Awake()
     {
         instance = this;
 
     }
+    public void Start()
+    {
+        level = PlayerPrefs.GetInt(keyForData.level_key);
+    }
     // Start is called before the first frame update
     //public void WinPopup()
     //{
     //    popupWin.SetActive(true);
-        
+
     //}
     //public void LosePopup()
     //{
@@ -35,18 +40,28 @@ public class UIPopupManager : MonoBehaviour
     //{
     //    popupGif.SetActive(true);
     //    popupWin.SetActive(false);
-   
+
     //}
     public void ChangeScence()
     {
-        SceneManager.LoadScene("story");
         Time.timeScale = 1;
+        if (level <= 5)
+            SceneManager.LoadScene("story");
+        else
+            SceneManager.LoadScene("ChoseGun");
+        
     }
     public void Gif()
     {
-        int level = PlayerPrefs.GetInt(keyForData.level_key);
-        gif1.sprite = ListGif[level - 1];
-        gif2.sprite = ListGif[level];
+       
+        if (level >= 5)
+        {
+            gif1.gameObject.SetActive(false);
+            gif2.gameObject.SetActive(false);
+            return;
+        }
+        gif1.sprite = ListGif[level*2 - 1];
+        gif2.sprite = ListGif[level*2-2];
         Debug.Log("xuat qua tang");
     }
 }

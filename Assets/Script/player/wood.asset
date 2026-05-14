@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: wood
   m_EditorClassIdentifier: 
   MaxHp: 30
-  Damage: 150
-  Range: 4
+  Damage: 400
+  Range: 3
   Level: 0
-  cost: 75
-  countDown: 0.8
+  cost: 100
+  countDown: 0.7
   element: 1
   cointUpdate: 900
