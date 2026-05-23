@@ -39,11 +39,11 @@ public class Cannon : towerGun
     public override void UpdateLevel()
     {
         currentLevel++;
-        currentRange += 0.2f;
+        currentRange += 0.1f;
         currentDamage += (int)(data.Damage * 0.2f);
         currentCost *=2;
         Ndamge = currentDamage + (int)(data.Damage * 0.2f);
-        Nrange = currentRange + 0.2f;
+        Nrange = currentRange + 0.1f;
         circleRange.transform.localScale = new Vector3(currentRange * 2, currentRange * 2, 1);
         CircleCollider2D circle = GetComponent<CircleCollider2D>();
         circle.radius = currentRange;

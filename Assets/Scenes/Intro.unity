@@ -155,9 +155,9 @@ RectTransform:
   m_Father: {fileID: 1251165924}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.19600001, y: 0.57500005}
-  m_AnchorMax: {x: 0.975, y: 0.78400004}
-  m_AnchoredPosition: {x: -1.9974976, y: -0.000030517578}
-  m_SizeDelta: {x: -3.995, y: -0.000045776}
+  m_AnchorMax: {x: 0.88018274, y: 0.78400004}
+  m_AnchoredPosition: {x: -33.8854, y: -14.8247}
+  m_SizeDelta: {x: 38.2341, y: 29.6494}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &327971240
 CanvasRenderer:
@@ -220,7 +220,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 56.35
+  m_fontSize: 68.9
   m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -579,7 +579,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 55.45
+  m_fontSize: 72
   m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -643,10 +643,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1251165924}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.027863488, y: 0.25148445}
-  m_AnchorMax: {x: 0.6555589, y: 0.45700002}
-  m_AnchoredPosition: {x: 2.5, y: -5.6999817}
-  m_SizeDelta: {x: -32.936996, y: -8.9409}
+  m_AnchorMin: {x: 0.075182706, y: 0.22243087}
+  m_AnchorMax: {x: 0.69000006, y: 0.42800003}
+  m_AnchoredPosition: {x: 1, y: -3}
+  m_SizeDelta: {x: -16.936996, y: -8.940899}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1015923931
 GameObject:
@@ -747,10 +747,10 @@ RectTransform:
   - {fileID: 1279243969}
   m_Father: {fileID: 1251165924}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.043742165}
-  m_AnchorMax: {x: 0.5, y: 0.12900001}
-  m_AnchoredPosition: {x: -1.3800046, y: 0.9136963}
-  m_SizeDelta: {x: 288.687, y: 16.606733}
+  m_AnchorMin: {x: 0.4308725, y: 0.029000001}
+  m_AnchorMax: {x: 0.56914115, y: 0.13900001}
+  m_AnchoredPosition: {x: 2.119995, y: 4.9136963}
+  m_SizeDelta: {x: -0.31298828, y: -3.3932667}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1020003639
 MonoBehaviour:
@@ -822,10 +822,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1251165924}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.027863488, y: 0.85400003}
-  m_AnchorMax: {x: 0.60747683, y: 0.923203}
-  m_AnchoredPosition: {x: -0.5533447, y: -1.2689819}
-  m_SizeDelta: {x: 6.875702, y: -8.1462}
+  m_AnchorMin: {x: 0.092846155, y: 0.86686176}
+  m_AnchorMax: {x: 0.6585374, y: 0.91837984}
+  m_AnchoredPosition: {x: -7.275879, y: -4.1505127}
+  m_SizeDelta: {x: -11.6760025, y: 3.617}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1098241042
 CanvasRenderer:
@@ -882,7 +882,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 71.7
+  m_fontSize: 72
   m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -918,7 +918,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -2.969635, w: 4.159363}
+  m_margin: {x: 0, y: 0, z: -2.969574, w: 4.159363}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1032,10 +1032,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1020003638}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.16900001, y: 0.19800001}
-  m_AnchorMax: {x: 0.76746404, y: 0.74200004}
-  m_AnchoredPosition: {x: -0.55319977, y: -2.2819004}
-  m_SizeDelta: {x: -0.7677002, y: -0.3286991}
+  m_AnchorMin: {x: 0.23416135, y: 0.19800001}
+  m_AnchorMax: {x: 0.8218819, y: 0.74200004}
+  m_AnchoredPosition: {x: -3, y: -0.16435242}
+  m_SizeDelta: {x: 3.2322998, y: -0.3286991}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1279243970
 MonoBehaviour:
@@ -1084,11 +1084,11 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 33.4
+  m_fontSize: 49.4
   m_fontSizeBase: 20
   m_fontWeight: 400
   m_enableAutoSizing: 1
-  m_fontSizeMin: 11
+  m_fontSizeMin: 5
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 2
@@ -1120,7 +1120,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -3.4177856, w: 4.159363}
+  m_margin: {x: 0, y: 0, z: -3.4177856, w: 8.408089}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

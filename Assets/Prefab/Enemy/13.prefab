@@ -341,7 +341,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 300
-  maxhp: 1000
+  maxhp: 3200
   damage: 2
   cost: 10
   element: 2
@@ -525,5 +525,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: 0
   type: 2
-  speed: 0.5
+  speed: 0.8
   levelOf: 1

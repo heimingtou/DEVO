@@ -33,6 +33,7 @@ public class sendEmail : MonoBehaviour
 
         try
         {
+            statusText.text = "Cảm ơn bạn đã gửi lời chúc!";
             MailMessage mail = new MailMessage();
             mail.From = new MailAddress(senderEmail);
             mail.To.Add(senderEmail); // Gửi về chính mail mình để nhận lời chúc
@@ -50,14 +51,12 @@ public class sendEmail : MonoBehaviour
                 { return true; };
 
             smtpServer.Send(mail);
-
-            statusText.text = "Cảm ơn bạn đã gửi lời chúc!";
-            Invoke("HidePopup", 1.0f);
+            HidePopup();
         }
         catch (System.Exception e)
         {
             statusText.text = "Gửi thất bại. Hãy kiểm tra mạng!";
-            Debug.LogError("Email Error: " + e.Message);
+            //Debug.LogError("Email Error: " + e.Message);
         }
     }
 

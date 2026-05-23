@@ -342,9 +342,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 120
-  maxhp: 3700
+  maxhp: 4000
   damage: 2
-  cost: 10
+  cost: 8
   element: 4
   blood: {fileID: 8231094605329780811}
   idexplore: 2

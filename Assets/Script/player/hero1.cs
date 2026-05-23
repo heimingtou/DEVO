@@ -43,12 +43,12 @@ public class hero1 : tower
             if(hit.collider!=null)
             {
                 //  Debug.Log("hit null");
-                Debug.Log("Hit: " + hit.collider.gameObject.name + " with tag: " + hit.collider.tag);
+                //Debug.Log("Hit: " + hit.collider.gameObject.name + " with tag: " + hit.collider.tag);
 
             }
             if (EventSystem.current.IsPointerOverGameObject())
             {
-                Debug.Log("Đang click vào UI - Bỏ qua logic game");
+               // Debug.Log("Đang click vào UI - Bỏ qua logic game");
                
                 return;
             }

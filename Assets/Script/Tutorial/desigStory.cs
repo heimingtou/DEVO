@@ -20,7 +20,7 @@ public class desigStory : MonoBehaviour
     {
         // 1. Lấy level hiện tại (0 đến 4)
         currentLevelIndex = PlayerPrefs.GetInt(keyForData.level_key)-1;
-        Debug.Log($"currentIndex= {currentLevelIndex}");
+        //Debug.Log($"currentIndex= {currentLevelIndex}");
         // 2. Kiểm tra trạng thái: Vừa thắng trận quay về hay là bắt đầu màn mới
         // Bạn cần set PlayerPrefs.SetInt("IsAfterBattle", 1) sau khi thắng ở Scene chiến đấu
         isAfterBattle = PlayerPrefs.GetInt("IsAfterBattle", 0) == 1;
@@ -66,7 +66,7 @@ public class desigStory : MonoBehaviour
         else if (!isAfterBattle)
         {
             // Sau khi xem Hint xong, bấm Space lần nữa để đi đánh nhau
-            Debug.Log("Chuyển sang cảnh chọn súng/chiến đấu...");
+          //  Debug.Log("Chuyển sang cảnh chọn súng/chiến đấu...");
             PlayerPrefs.SetInt("IsAfterBattle", 1); // Đánh dấu để khi quay lại sẽ hiện Result
             string map = PlayerPrefs.GetString(keyForData.map_key);
             SceneManager.LoadScene(map);
@@ -75,25 +75,30 @@ public class desigStory : MonoBehaviour
         {
             int level = PlayerPrefs.GetInt(keyForData.level_key);
             // Sau khi xem Result xong, bấm Space để chuyển sang Level tiếp theo
-            Debug.Log("Tiếp tục hành trình khám phá...");
+            //Debug.Log("Tiếp tục hành trình khám phá...");
             PlayerPrefs.SetInt("IsAfterBattle", 0); // Reset trạng thái
                                                     // Lưu ý: Việc tăng Level nên thực hiện ở đây hoặc sau khi hiện Result
                                                     // SceneManager.LoadScene("MainMap");
                                                     // 
+           
             if (level == 5)
             {
                 SceneManager.LoadScene("SendMail");
-            }
-            
                 level++;
                 PlayerPrefs.SetInt(keyForData.level_key, level);
-            
-            SceneManager.LoadScene("ChoseGun");
+            }
+            else
+            {
+                level++;
+                PlayerPrefs.SetInt(keyForData.level_key, level);
+                SceneManager.LoadScene("ChoseGun");
+            }
+                
         }
     }
     void ShowNextLine()
     {
-        Debug.Log(currentLevelIndex);
+        //Debug.Log(currentLevelIndex);
         if (isAfterBattle)
         {
             dialogues[currentLevelIndex].textUI.gameObject.SetActive(true);
@@ -122,36 +127,49 @@ public class desigStory : MonoBehaviour
     IEnumerator TypeText(DialogueLine line)
     {
         isTyping = true;
-        line.textUI.text = "";
-        foreach (char c in line.content.ToCharArray())
+
+        // Đảm bảo text đã được gán đầy đủ vào component
+        line.textUI.text = line.content;
+        line.textUI.maxVisibleCharacters = 0;
+
+        int totalCharacters = line.content.Length;
+        for (int i = 0; i <= totalCharacters; i++)
         {
-            line.textUI.text += c;
-            yield return new WaitForSeconds(0.03f); // 0.05 hơi chậm, 0.03 sẽ mượt hơn
+            line.textUI.maxVisibleCharacters = i;
+            yield return new WaitForSeconds(0.03f);
         }
+
         isTyping = false;
     }
-
     void FinishLineImmediately()
     {
-        StopCoroutine(typingCoroutine);
+        if (typingCoroutine != null) StopCoroutine(typingCoroutine);
         isTyping = false;
 
         if (!isAfterBattle)
-            dialogues[currentLevelIndex].textUI.text = dialogues[currentLevelIndex].content;
+        {
+            dialogues[currentLevelIndex].textUI.maxVisibleCharacters = dialogues[currentLevelIndex].content.Length;
+        }
         else
-            result[currentLevelIndex].textUI.text = result[currentLevelIndex].content;
+        {
+            result[currentLevelIndex].textUI.maxVisibleCharacters = result[currentLevelIndex].content.Length;
+        }
     }
 
     void PrepareUI()
     {
         foreach (var line in dialogues)
         {
-            line.textUI.text = "";
+            if (line.textUI == null) continue;
+            line.textUI.text = line.content; // Gán trước để cố định kích thước
+            line.textUI.maxVisibleCharacters = 0;
             line.textUI.gameObject.SetActive(false);
         }
         foreach (var line in result)
         {
-            line.textUI.text = "";
+            if (line.textUI == null) continue;
+            line.textUI.text = line.content; // Gán trước để cố định kích thước
+            line.textUI.maxVisibleCharacters = 0;
             line.textUI.gameObject.SetActive(false);
         }
     }

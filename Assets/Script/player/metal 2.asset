@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   MaxHp: 30
   Damage: 70
-  Range: 3
+  Range: 2.3
   Level: 0
   cost: 75
   countDown: 0.1

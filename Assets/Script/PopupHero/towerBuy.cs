@@ -59,6 +59,6 @@ public class towerBuy : MonoBehaviour
         }
         frameImg.color = white;
         isChangeColor = false;
-        Debug.Log("Đã hết 1 giây, dừng chạy!");
+       // Debug.Log("Đã hết 1 giây, dừng chạy!");
     }
 }

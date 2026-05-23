@@ -62,7 +62,7 @@ public class HeroUIPopup : MonoBehaviour
         }
         sell.text = ((int)targetSprite.currentCost / 2).ToString();
         target =targetTower;
-        Debug.Log("set popup");
+        //Debug.Log("set popup");
     }
     public void updateLevel()
     {
@@ -101,7 +101,7 @@ public class HeroUIPopup : MonoBehaviour
     public void SetPopup(GameObject towerToClick)
     {
         tower targetSprite = towerToClick.GetComponent<tower>();
-        Debug.Log("bat tat popup");
+       // Debug.Log("bat tat popup");
        if(!isShow)
         {
             target = towerToClick;

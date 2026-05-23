@@ -50,17 +50,17 @@ public class spawnEnemyManager : MonoBehaviour
         if (count == countEnemy)
         {
             isSpawn = false;
-            NextWave.instance.NextWaves();
+            NextWave.instance.NextWaves("Next wave" );
             SpawnWarming();
             //  Debug.Log("endWave");
-            if(LevelManager.instance.countWave == LevelManager.instance.waveForLevel)
+            if(LevelManager.instance.countWave ==( LevelManager.instance.waveForLevel-1))
             {
-                NextWave.instance.ChangeWave("End Wave");
+
+                NextWave.instance.NextWaves("End Wave");
             }
         }
         if (!isSpawn)
             return;
-        
         timer += Time.deltaTime;
         if(timer>timeSpaw)
         {
@@ -69,7 +69,6 @@ public class spawnEnemyManager : MonoBehaviour
             Debug.Log(timeSpaw);
             //count++;
         }
-
     }
     void SpawnWarming()
     {
@@ -224,7 +223,12 @@ public class spawnEnemyManager : MonoBehaviour
             enemyData.RemoveAt(enemyData.Count - 1);
             gameManager.instance.showWave();
             Debug.Log("start Wave");
-            NextWave.instance.ChangeWave($"Wave {LevelManager.instance.countWave}/{LevelManager.instance.waveForLevel}");
+            if(LevelManager.instance.countWave == LevelManager.instance.waveForLevel)
+            {
+                NextWave.instance.ChangeWave("End Wave");
+            }
+            else
+                NextWave.instance.ChangeWave($"Wave {LevelManager.instance.countWave}/{LevelManager.instance.waveForLevel}");
         }
         OffWarming();
     }

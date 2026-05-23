@@ -110,8 +110,8 @@ Transform:
   m_GameObject: {fileID: 6637129957920211751}
   serializedVersion: 2
   m_LocalRotation: {x: -0.43364045, y: 0.6040933, z: -0.4232543, w: 0.5175742}
-  m_LocalPosition: {x: -0, y: 0.059, z: -0.5797}
-  m_LocalScale: {x: 0.9321091, y: 0.6178, z: 1}
+  m_LocalPosition: {x: 0, y: 0.02, z: -0.58}
+  m_LocalScale: {x: 0.5121126, y: 0.5331925, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5362898704649032216}
@@ -198,8 +198,8 @@ Transform:
   m_GameObject: {fileID: 8541706970180620444}
   serializedVersion: 2
   m_LocalRotation: {x: 0.13084602, y: -0.5808772, z: -0.033462487, w: 0.80270875}
-  m_LocalPosition: {x: -0, y: -0.065, z: 0.009}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
+  m_LocalPosition: {x: -0, y: -0.0552, z: -0.1877}
+  m_LocalScale: {x: 0.6053582, y: 0.6259791, z: 0.8507}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6737295955347914290}
@@ -341,7 +341,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 300
-  maxhp: 60000
+  maxhp: 90000
   damage: 2
   cost: 20
   element: 2

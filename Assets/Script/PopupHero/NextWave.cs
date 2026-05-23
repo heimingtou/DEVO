@@ -21,11 +21,11 @@ public class NextWave : MonoBehaviour
         nextWave.color=temp;
         text.text = textWave;
     }
-    public void NextWaves()
+    public void NextWaves(string textWave)
     {
         Color temp = nextWave.color;
         temp.a = 1f;
         nextWave.color = temp;
-        text.text = "Next Wave";
+        text.text = textWave;
     }
 }

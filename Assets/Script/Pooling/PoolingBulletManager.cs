@@ -59,7 +59,7 @@ public class PoolingBulletManager : MonoBehaviour
             return null;
         if (enemyToSpawn.Count <= 0)
         {
-            Debug.Log("tao them");
+            //Debug.Log("tao them");
             AddBulletToPool(id);
         }
         bullet enemy = enemyToSpawn.Pop();

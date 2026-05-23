@@ -26,8 +26,8 @@ Transform:
   m_GameObject: {fileID: 382416825837329665}
   serializedVersion: 2
   m_LocalRotation: {x: -0.43364048, y: 0.6040933, z: -0.42325434, w: 0.5175742}
-  m_LocalPosition: {x: 0, y: 0.29, z: -0.99}
-  m_LocalScale: {x: 1.2332644, y: 0.6178, z: 1}
+  m_LocalPosition: {x: 0, y: 0.268, z: -1.012}
+  m_LocalScale: {x: 0.5224023, y: 0.5124651, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 7600674359575780516}
@@ -111,7 +111,7 @@ Transform:
   m_GameObject: {fileID: 5957693581970915148}
   serializedVersion: 2
   m_LocalRotation: {x: -0.038116466, y: -0.015221549, z: -0.0025382338, w: 0.99915415}
-  m_LocalPosition: {x: -0.568, y: 0.076, z: -0.562}
+  m_LocalPosition: {x: -0.532, y: 0.092, z: -0.562}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -198,8 +198,8 @@ Transform:
   m_GameObject: {fileID: 8541706970180620444}
   serializedVersion: 2
   m_LocalRotation: {x: 0.13084602, y: -0.5808772, z: -0.033462487, w: 0.80270875}
-  m_LocalPosition: {x: -0, y: 0.172, z: -0.094}
-  m_LocalScale: {x: 1.2, y: 1.2, z: 1}
+  m_LocalPosition: {x: -0, y: 0.133, z: -0.26}
+  m_LocalScale: {x: 0.5977032, y: 0.52318615, z: 0.74774384}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6737295955347914290}
@@ -245,7 +245,7 @@ SpriteRenderer:
   m_SortingLayerID: 1812437081
   m_SortingLayer: 4
   m_SortingOrder: 7
-  m_Sprite: {fileID: 21300000, guid: 90ee7787efd3885428d5ad13ba6512db, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8bbf69e403170dc4ca7607bbb224c732, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -318,8 +318,8 @@ BoxCollider2D:
   m_Offset: {x: -0.03601277, y: -0.03870231}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5208421}
-    oldSize: {x: 1.28, y: 1.28}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 2.14, y: 1.45}
     newSize: {x: 1.1, y: 0.6}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -341,9 +341,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   hp: 800
-  maxhp: 55000
+  maxhp: 90000
   damage: 2
-  cost: 30
+  cost: 15
   element: 4
   blood: {fileID: 5957693581970915148}
   idexplore: 1

@@ -1,6 +1,7 @@
 ﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using TMPro;
 
 [System.Serializable]
 public class DialogueLine
@@ -32,7 +33,9 @@ public class StoryControll : MonoBehaviour
         // Ẩn tất cả các Text lúc đầu
         foreach (var line in dialogues)
         {
-            line.textUI.text = "";
+           
+            line.textUI.text = line.content;
+            line.textUI.maxVisibleCharacters = 0;
             line.textUI.gameObject.SetActive(false);
         }
     }
@@ -87,30 +90,41 @@ public class StoryControll : MonoBehaviour
             }
             else
             {
-                Debug.Log("Hết cốt truyện! Chuyển cảnh...");
+               // Debug.Log("Hết cốt truyện! Chuyển cảnh...");
                 UnityEngine.SceneManagement.SceneManager.LoadScene("ChoseGun");
             }
         }
 
-        IEnumerator TypeText(DialogueLine line)
+    IEnumerator TypeText(DialogueLine line)
+    {
+        isTyping = true;
+        
+        line.textUI.text = line.content;
+        int totalCharacters = line.content.Length;
+
+        for (int i = 0; i <= totalCharacters; i++)
         {
-            isTyping = true;
-            line.textUI.text = "";
-            foreach (char c in line.content.ToCharArray())
-            {
-                line.textUI.text += c;
-                yield return new WaitForSeconds(0.01f);
-            }
-            isTyping = false;
-            currentLineIndex++;
+            
+            line.textUI.maxVisibleCharacters = i;
+
+            yield return new WaitForSeconds(0.02f);
         }
 
-        void FinishLineImmediately()
-        {
-            StopCoroutine(typingCoroutine);
-            dialogues[currentLineIndex].textUI.text = dialogues[currentLineIndex].content;
-            isTyping = false;
-            currentLineIndex++;
-        }
-    
+        isTyping = false;
+        currentLineIndex++;
+    }
+
+    void FinishLineImmediately()
+    {
+        if (typingCoroutine != null) StopCoroutine(typingCoroutine);
+
+        // CHỖ SỬA 4: Khi nhấn bỏ qua (skip), chỉ cần hiện toàn bộ ký tự đã dàn trang.
+        dialogues[currentLineIndex].textUI.maxVisibleCharacters = dialogues[currentLineIndex].content.Length;
+
+        isTyping = false;
+        currentLineIndex++;
+    }
+
+
+
 }

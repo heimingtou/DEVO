@@ -9,6 +9,7 @@ public class boosterBuy : MonoBehaviour
 {
     public UnityEngine.UI.Image boosterImg;
     public TMP_Text count;
+    public int countItem;
     //public static boosterBuy instance;
     private void Awake()
     {
@@ -27,16 +28,26 @@ public class boosterBuy : MonoBehaviour
     }
     public void addIfShop(baseBoom booster)
     {
-        
+        countItem = booster.count;
         if (booster == null)
         {
-            Debug.Log("NULL");
+           
         }
         boosterImg.sprite = booster.sprite;
         count.text = booster.count.ToString();
     }
-    public void changeCount(int countBooster)
+    public void changeCount()
     {
-        count.text = countBooster.ToString();
+        countItem--;
+        count.text = countItem.ToString() ;
+    }
+    public bool CheckCount()
+    {
+        if (countItem > 0)
+        {
+            return true;
+        }
+        else
+            return false;
     }
 }

@@ -18,7 +18,7 @@ public class ChoseGunManager : MonoBehaviour
     public TMP_Text gem;
     public TMP_Text type;
     public TMP_Text pinkGem;
-    public TMP_Text totalPin;
+  //  public TMP_Text totalPin;
     public UnityEngine.Sprite background5;
     public UnityEngine.Sprite background0;
     public UnityEngine.UI.Image background;
@@ -28,13 +28,13 @@ public class ChoseGunManager : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        PlayerPrefs.SetInt(keyForData.level_key, 8);
+       //PlayerPrefs.SetInt(keyForData.level_key, 6);
         
         SpawnGunShop();
         TextCount();
         //PlayerPrefs.SetInt(keyForData.gem_key, 9000);
         pinkGem.text = PlayerPrefs.GetInt(keyForData.gem_key).ToString();
-        totalPin.text=PlayerPrefs.GetInt(keyForData.pin_key).ToString();
+       // totalPin.text=PlayerPrefs.GetInt(keyForData.pin_key).ToString();
         int i = PlayerPrefs.GetInt(keyForData.level_key);
         if (i > 5)
         {
@@ -45,7 +45,7 @@ public class ChoseGunManager : MonoBehaviour
         {
             background.sprite = background0;
         }
-        Debug.Log(i);
+        
         for (int j=0; j<ListLockImg.Count;j++)
         {
             ListLockImg[j].gameObject.SetActive(true);
@@ -99,7 +99,7 @@ public class ChoseGunManager : MonoBehaviour
         TowerInfPopup.instance.SetPopup(towerScript);
         setButton(towerScript,script);
         script.changeImange();
-        Debug.Log(towerScript.isUnclock);
+       
         if (script.isChose || !towerScript.isUnclock )
         {
             

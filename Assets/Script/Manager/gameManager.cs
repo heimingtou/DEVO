@@ -191,7 +191,7 @@ public class gameManager : MonoBehaviour
         if (isChosingGun)
             return;
         baseBoom script= booster.GetComponent<baseBoom>();
-        if(script.count>0)
+        if(booster.boosterUi.CheckCount())
        {
             isChosingGun = true;
             cursorCustom.gameObject.SetActive(true);
@@ -200,8 +200,8 @@ public class gameManager : MonoBehaviour
         rangeCircle.transform.localScale= new Vector3(script.range*2,script.range*2, 1);
         UnityEngine.Cursor.visible = false;
          boomToBuy = booster;
-         script.count--;
-         booster.boosterUi.changeCount(script.count);
+         //script.count--;
+         booster.boosterUi.changeCount();
        // boosterBuy.instance.changeCount(script.count);
         }
     }
