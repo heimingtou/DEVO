@@ -66,7 +66,7 @@ public class spawnEnemyManager : MonoBehaviour
         {
             timer = 0;
             spawn();
-            Debug.Log(timeSpaw);
+            //Debug.Log(timeSpaw);
             //count++;
         }
     }
@@ -222,7 +222,7 @@ public class spawnEnemyManager : MonoBehaviour
             temp = enemyData[enemyData.Count - 1];
             enemyData.RemoveAt(enemyData.Count - 1);
             gameManager.instance.showWave();
-            Debug.Log("start Wave");
+            //Debug.Log("start Wave");
             if(LevelManager.instance.countWave == LevelManager.instance.waveForLevel)
             {
                 NextWave.instance.ChangeWave("End Wave");
@@ -239,7 +239,7 @@ public class spawnEnemyManager : MonoBehaviour
         if (count==countEnemy&& LevelManager.instance.countWave == LevelManager.instance.waveForLevel && activeEnemies.Length <= 0)
         {
             gameManager.instance.win();
-            Debug.Log(countEnemyLive);
+            //Debug.Log(countEnemyLive);
             endGame = true;
         }
     }

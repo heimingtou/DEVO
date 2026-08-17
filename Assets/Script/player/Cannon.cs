@@ -20,6 +20,8 @@ public class Cannon : towerGun
     {
         if (time <= countdown)
         {
+            Debug.Log("ban");
+            Debug.Log("count down " + countdown);
             //GameObject bulletVirtual = Instantiate(bullet, gun.transform.position, Quaternion.identity);
             timeShoot += Time.deltaTime;
             if(timeShoot>=countShoot)
@@ -51,7 +53,7 @@ public class Cannon : towerGun
         GameObject up = Instantiate(gameManager.instance.levelUp, transform.position, Quaternion.identity);
         if (up != null)
         {
-            Debug.Log("da them vfx");
+            //Debug.Log("da them vfx");
         }
         sr.sprite = updateRange[currentLevel];
         countShoot = countdown / (currentLevel + 1);

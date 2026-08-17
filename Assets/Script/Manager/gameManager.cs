@@ -74,8 +74,6 @@ public class gameManager : MonoBehaviour
     }
     void Start ()
     {
-       
-        Debug.Log("bat dau");
         showWave();
         popupWin.transform.localScale = Vector3.zero;
         popupLose.transform.localScale = Vector3.zero;
@@ -83,7 +81,7 @@ public class gameManager : MonoBehaviour
         TextHp.text = $"{hpPlayer}/{MaxHp}";
         SpawnBoosterShop();
         SpawnGunShop();
-        Debug.Log("start now");
+        
     }
 
     // Update is called once per frame
@@ -122,7 +120,7 @@ public class gameManager : MonoBehaviour
         }
         if(nearlestTile!=null)
         {
-            Debug.Log("bat duoc vi tri gan");
+           
             cursorCustom.transform.position = nearlestTile.transform.position;
             nearlestTile.rend.color = nearlestTile.green;
         }

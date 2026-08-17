@@ -26,22 +26,6 @@ public class UIPopupManager : MonoBehaviour
     {
         level = PlayerPrefs.GetInt(keyForData.level_key);
     }
-    // Start is called before the first frame update
-    //public void WinPopup()
-    //{
-    //    popupWin.SetActive(true);
-
-    //}
-    //public void LosePopup()
-    //{
-    //    popupLose.SetActive(true);
-    //}
-    //public void GifPopup()
-    //{
-    //    popupGif.SetActive(true);
-    //    popupWin.SetActive(false);
-
-    //}
     public void ChangeScence()
     {
         Time.timeScale = 1;
@@ -62,6 +46,6 @@ public class UIPopupManager : MonoBehaviour
         }
         gif1.sprite = ListGif[level*2 - 1];
         gif2.sprite = ListGif[level*2-2];
-        Debug.Log("xuat qua tang");
+        //Debug.Log("xuat qua tang");
     }
 }

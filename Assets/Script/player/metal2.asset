@@ -17,6 +17,6 @@ MonoBehaviour:
   Range: 2.7
   Level: 0
   cost: 100
-  countDown: 0.55
+  countDown: 0.3
   element: 3
   cointUpdate: 900
