@@ -97,7 +97,6 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
-.vs/
 # Android keystore
 *.keystore
 *.jks
@@ -107,7 +106,11 @@ Assets/Paid - GUI Pro-FantasyRPG/
 Assets/Paid - GUI Pro-FantasyRPG.meta
 Assets/Paid - Super 2D GUI Kit - Layer Lab/
 Assets/Paid - Super 2D GUI Kit - Layer Lab.meta
+
 # Third-party Unity assets kept locally
 /Assets/Epic Toon FX/
+/Assets/Epic Toon FX.meta
 /Assets/Mobile Games Bundle/
+/Assets/Mobile Games Bundle.meta
 /Assets/UNI VFX/
+/Assets/UNI VFX.meta

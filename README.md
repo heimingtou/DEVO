@@ -1,4 +1,4 @@
-﻿# Defend-Legend-game
+﻿# UIT Defense (Defend Legend)
 
 Compact tower‑defense prototype built with Unity. Enemies follow spline paths (Curvy) while the player places and upgrades towers, uses boosters, and defends waves. The project contains pooling, VFX, UI popups, and a simple progression/wave system.
 
@@ -35,7 +35,12 @@ Notes:
   - `Curvy` — spline manager that groups splines by enemy type
   - `Pooling` — object pooling for bullets/VFX
   - `PopupHero` — UI for hero/tower/shop popups
-  - `booster`, `bullet`, `building` — gameplay subsystems
+  - `booster` — booster gameplay scripts
+  - `bullet` — projectile scripts
+  - `DragCamera` — camera drag controls
+  - `Sound` — audio management scripts
+  - `Tutorial` — tutorial flow and guidance
+  - `cursor` — cursor and pointer behavior
 - `Assets/Plugins/ToolBuddy/Assets/Curvy` — Curvy integration files (if included)
 
 Key files:
